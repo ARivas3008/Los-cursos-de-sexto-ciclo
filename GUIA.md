@@ -1,5 +1,7 @@
 # Guía de preparación — Aplicaciones Web
 
+> **Continuación:** [Manual ampliado, ejercicios y laboratorios adicionales](MANUAL-AMPLIADO.md).
+
 Base: [SILABO.md](SILABO.md), UPC 2026-2. Los ejercicios y proyectos son originales de práctica; la distribución semanal dentro de las unidades es propuesta, no cronograma oficial. Objetivo: implementar de cero una solución frontend/backend, explicar cada decisión y probarla sin asistencia durante simulacros.
 
 ## Ruta y recursos reales
