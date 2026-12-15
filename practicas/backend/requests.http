@@ -1,0 +1,17 @@
+@base = http://localhost:5080/api/v1
+GET {{base}}/rooms
+
+###
+POST {{base}}/bookings
+Content-Type: application/json
+
+{"roomId":2,"attendees":10,"startsAt":"2030-04-10T15:00:00Z"}
+
+###
+GET {{base}}/bookings?roomId=2
+
+###
+POST {{base}}/bookings
+Content-Type: application/json
+
+{"roomId":1,"attendees":100,"startsAt":"2030-04-10T15:00:00Z"}
