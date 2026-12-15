@@ -1,0 +1,20 @@
+configure terminal
+hostname SW1
+vlan 10
+ name VENTAS
+vlan 20
+ name SISTEMAS
+interface fa0/1
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+interface fa0/2
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+interface gi0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20
+end
+show vlan brief
+show interfaces trunk
