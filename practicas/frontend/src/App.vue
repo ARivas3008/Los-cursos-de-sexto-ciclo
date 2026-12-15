@@ -1,0 +1,2 @@
+<template><header><h1>Booking Center</h1><RouterLink to="/bookings">Reservas</RouterLink></header><main><RouterView/></main></template>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;max-width:900px}form{display:grid;gap:.5rem;max-width:400px}input,select,button{padding:.6rem;font:inherit}li{margin:.7rem 0}button{cursor:pointer}button:disabled{opacity:.5}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #1463bc}</style>
