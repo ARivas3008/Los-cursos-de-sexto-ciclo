@@ -1,5 +1,7 @@
 # Guía de preparación — Complejidad Algorítmica
 
+> **Continuación:** [Manual ampliado, ejercicios y laboratorios adicionales](MANUAL-AMPLIADO.md).
+
 Base: [SILABO.md](SILABO.md), 2026-1. Material de práctica original, no exámenes oficiales. Instala Python 3, VS Code y Jupyter o Colab. Recursos: [CP Algorithms](https://cp-algorithms.com/), [VisuAlgo](https://visualgo.net/en), [MIT 6.006](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/), [Python tutorial](https://docs.python.org/3/tutorial/). Aprende cada algoritmo en cuatro pasos: problema, invariante/corrección, traza a mano, implementación y complejidad. n=elementos, V=vértices, E=aristas.
 
 ## Parte 1 — Semanas 1–8: comportamiento asintótico, búsqueda y grafos
