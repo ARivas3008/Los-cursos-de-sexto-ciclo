@@ -1,0 +1,16 @@
+d <- read.csv("datos.csv", stringsAsFactors=FALSE)
+stopifnot(nrow(d)==20, !anyNA(d), all(d$latencia_ms>0))
+x <- d$latencia_ms
+resumen <- data.frame(n=length(x),media=mean(x),mediana=median(x),varianza=var(x),desviacion=sd(x),cv=sd(x)/mean(x),q1=unname(quantile(x,.25)),q3=unname(quantile(x,.75)))
+print(resumen); write.csv(resumen,"resumen.csv",row.names=FALSE)
+print(table(d$canal,d$tipo)); print(prop.table(table(d$canal,d$tipo),1))
+pdf("graficos.pdf")
+barplot(sort(table(d$tipo),decreasing=TRUE),main="Frecuencias por tipo")
+hist(x,breaks=seq(80,180,20),right=FALSE,include.lowest=TRUE,main="Latencia",xlab="ms")
+boxplot(latencia_ms~canal,data=d,main="Latencia por canal",ylab="ms")
+dev.off()
+# Probabilidades de casos hipotéticos: parámetros, no ajuste a datos
+print(c(binomial=1-dbinom(0,12,.1),poisson=dpois(2,4),exponencial=pexp(6,rate=.25,lower.tail=FALSE),normal=pnorm(92,100,20/sqrt(25))))
+set.seed(42)
+print(sample(d$id,5,replace=FALSE))
+print(ceiling((1.96*40/8)^2))
