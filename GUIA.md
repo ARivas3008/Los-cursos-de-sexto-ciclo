@@ -1,5 +1,7 @@
 # Guía de preparación — Fundamentos de Arquitectura de Software
 
+> **Continuación:** [Manual ampliado, ejercicios y laboratorios adicionales](MANUAL-AMPLIADO.md).
+
 Base: [SILABO.md](SILABO.md), UPC 2026-2. Guía de práctica original; los entregables y rúbricas propuestas no son oficiales. Recursos: [C4 Model](https://c4model.com/), [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/patterns), [Saga](https://learn.microsoft.com/azure/architecture/patterns/saga), [Event Sourcing](https://learn.microsoft.com/azure/architecture/patterns/event-sourcing), [microservices patterns](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/patterns), [RabbitMQ tutorials](https://www.rabbitmq.com/tutorials), [Terraform](https://developer.hashicorp.com/terraform/docs), [Docker](https://docs.docker.com/). Objetivo: resolver un caso, diseñar y justificar, luego implementar y validar.
 
 ## Parte 1 — Semanas 1–2: arquitectura, C4, DDD, ADD
