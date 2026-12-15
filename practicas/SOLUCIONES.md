@@ -1,0 +1,3 @@
+# Solucionario
+1 ID identificador; canal/tipo nominal, latencia cuantitativa continua registrada en enteros, errores discreta. 2 login8, pago6, red6. 3 web login5,pago2,red3; móvil login3,pago4,red3; P=.5. 4 datos ordenados 80,85,...175; media y mediana 127.5. 5 s²=875, s=29.5804, CV≈23.20%. 6 posición Q1=5.75, Q1=103.75; Q3=151.25; IQR47.5. 7 cuatro por intervalo. 8 web media122.5, móvil132.5; diferencia descriptiva no causal, muestra ficticia.
+9 16/28=.57143 y 16/80=.2. 10 .4*.05/(.6*.02+.4*.05)=.625. 11 1-.9^12=.71757. 12 8e^-4=.14653. 13 e^-1.5=.22313. 14 Φ(-2)=.02275. 15 96.04 redondeado 97. 16 48 web,32 móvil. Rúbrica por pregunta: método, resultado e interpretación. No es evaluación oficial.
