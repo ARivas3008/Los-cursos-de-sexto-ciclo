@@ -1,24 +1,39 @@
 # Cursos de sexto ciclo — UPC
 
-Material de preparación para 2027-1 basado en los sílabos de 2026. Cada curso conserva su rama independiente, su sílabo reconstruido y una guía de estudio organizada por partes.
+Preparación anticipada para 2027-1 basada en sílabos de 2026. Cada rama conserva el sílabo, la guía inicial y un manual ampliado con teoría, ejemplos desarrollados, laboratorios y simulacros de elaboración propia.
 
-| Curso | Créditos | Periodo base | Sílabo | Guía | Partes |
-|---|---:|---|---|---|---:|
-| Aplicaciones Web | 4 | 2026-2 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/aplicaciones-web/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/aplicaciones-web/GUIA.md) | 4 |
-| Estadística Aplicada I | 4 | 2026-2 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/estadistica-aplicada/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/estadistica-aplicada/GUIA.md) | 4 |
-| Complejidad Algorítmica | 4 | 2026-1 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/complejidad-algoritmica/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/complejidad-algoritmica/GUIA.md) | 4 |
-| Redes y Comunicaciones de Datos | 4 | 2026-2 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/redes-y-comunicaciones/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/redes-y-comunicaciones/GUIA.md) | 5 |
-| Fundamentos de Arquitectura de Software | 5 | 2026-2 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/fundamentos-arquitectura-software/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/fundamentos-arquitectura-software/GUIA.md) | 5 |
-| Historia de la Filosofía | 3 | 2026-1 (parcial) | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/historia-de-la-filosofia/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/historia-de-la-filosofia/GUIA.md) | 4 |
+| Curso | Créditos | Periodo base | Sílabo | Guía inicial | Manual ampliado | Partes + capítulos |
+|---|---:|---|---|---|---|---:|
+| Aplicaciones Web | 4 | 2026-2 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/aplicaciones-web/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/aplicaciones-web/GUIA.md) | [Manual](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/aplicaciones-web/MANUAL-AMPLIADO.md) | 4 + 5 |
+| Estadística Aplicada I | 4 | 2026-2 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/estadistica-aplicada/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/estadistica-aplicada/GUIA.md) | [Manual](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/estadistica-aplicada/MANUAL-AMPLIADO.md) | 4 + 7 |
+| Complejidad Algorítmica | 4 | 2026-1 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/complejidad-algoritmica/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/complejidad-algoritmica/GUIA.md) | [Manual](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/complejidad-algoritmica/MANUAL-AMPLIADO.md) | 4 + 8 |
+| Redes y Comunicaciones de Datos | 4 | 2026-2 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/redes-y-comunicaciones/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/redes-y-comunicaciones/GUIA.md) | [Manual](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/redes-y-comunicaciones/MANUAL-AMPLIADO.md) | 5 + 7 |
+| Fundamentos de Arquitectura de Software | 5 | 2026-2 | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/fundamentos-arquitectura-software/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/fundamentos-arquitectura-software/GUIA.md) | [Manual](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/fundamentos-arquitectura-software/MANUAL-AMPLIADO.md) | 5 + 7 |
+| Historia de la Filosofía | 3 | 2026-1 (parcial) | [Sílabo](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/historia-de-la-filosofia/SILABO.md) | [Guía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/historia-de-la-filosofia/GUIA.md) | [Manual](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/blob/historia-de-la-filosofia/MANUAL-AMPLIADO.md) | 4 + 7 |
 
-Total previsto: 24 créditos; 26 partes de estudio.
+Total previsto: 24 créditos; 26 partes originales y 41 capítulos adicionales. 12 documentos didácticos en seis ramas.
 
-## Cómo estudiar
-1. Leer la unidad del sílabo y la explicación de la guía.
-2. Resolver el ejemplo a mano, repetirlo sin mirar y cambiar los datos.
-3. Ejecutar los laboratorios en un entorno propio y registrar resultados.
-4. Resolver simulacros sin asistencia y revisar errores. Objetivo orientativo: dos simulacros consecutivos con al menos 17/20.
-5. Revisar el sílabo oficial de matrícula 2027-1 antes de tomar como definitivas fechas y ponderaciones.
+## Ruta propuesta de vacaciones (8 semanas, adaptable)
 
-## Alcance y límites
-Los sílabos son reconstrucciones de los documentos aportados, no facsímiles. Las guías son material didáctico original, con recursos externos, ejemplos, laboratorios, simulacros y rúbricas propias. Los ejemplos técnicos no han sido ejecutados íntegramente en este entorno; deben verificarse al practicarlos. Historia de la Filosofía es provisional: falta el sílabo completo y confirmar su habilitación como electivo. El objetivo de dominio no constituye garantía de una nota ni del temario exacto de 2027-1.
+| Semana | Web | Algoritmos | Estadística | Redes | Arquitectura | Filosofía (provisional) |
+|---|---|---|---|---|---|---|
+| 1 | HTTP, C# | Big O | Variables y tablas | OSI/binario | C4 | Argumentación y Mill |
+| 2 | Vue y JS | Recurrencias, búsqueda | Medidas y gráficos | FLSM/VLSM | DDD/ADD | Berlin y republicanismo |
+| 3 | CRUD, Pinia, DDD | Backtracking, grafos | Control 1 de práctica | VLAN | Monolito y microservicios | Rawls, Nozick |
+| 4 | Router, i18n, EA1 de práctica | BFS, DFS, SCC, UFDS | Bayes | Inter-VLAN | Saga y contratos | Justicia, ensayo |
+| 5 | ASP.NET y EF | MST, caminos mínimos | Binomial y Poisson | Estático y RIP | Event Sourcing, CQRS | Elección racional |
+| 6 | CQRS, validación, API | Flujos, mochila | Normal, exponencial, TLC | DNS, WAN, PPP | Broker, cloud, IaC | Sen y juegos |
+| 7 | Seguridad, integración | Computabilidad, P/NP | Muestreo, control 2 | ACL, IPv6, IoT | Hexagonal, serverless | Ostrom y acción colectiva |
+| 8 | Simulacro integral | Simulacro integral | Informe y defensa | Topología integral | Caso integral | Ensayo y defensa |
+
+Propuesta de carga semanal: Web 4 h, Algoritmos 4 h, Estadística 3 h, Redes 3 h, Arquitectura 4 h, Filosofía 2 h (20 h de preparación, no horas de clase oficiales). Alterna teoría y práctica; si un tema no está dominado, repítelo antes de avanzar. Esta ruta es propuesta y no cronograma académico.
+
+## Método de dominio
+1. Leer la unidad del sílabo y la guía inicial.
+2. Resolver ejemplos del manual ampliado a mano y ejecutar los laboratorios en entorno propio.
+3. Cambiar datos y requisitos para comprobar comprensión.
+4. Hacer simulacros sin asistencia; corregir errores, repetir con otra variante. Objetivo orientativo: dos simulacros consecutivos con al menos 17/20 y capacidad de explicar el procedimiento.
+5. Revisar el sílabo oficial de matrícula 2027-1 antes de tomar como definitivos temas, fechas y pesos.
+
+## Alcance
+Los sílabos son reconstrucciones, no facsímiles. Las guías y manuales contienen explicaciones originales, referencias reales, ejercicios, código de ejemplo y rúbricas propias. Los fragmentos de programación, comandos y laboratorios no fueron ejecutados integralmente; requieren comprobación en sus entornos correspondientes. Filosofía sigue provisional por falta del sílabo completo y confirmación como electivo. La cobertura de contenidos no garantiza una nota o dominio sin práctica.
