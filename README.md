@@ -37,3 +37,14 @@ Propuesta de carga semanal: Web 4 h, Algoritmos 4 h, Estadística 3 h, Redes 3 h
 
 ## Alcance
 Los sílabos son reconstrucciones, no facsímiles. Las guías y manuales contienen explicaciones originales, referencias reales, ejercicios, código de ejemplo y rúbricas propias. Los fragmentos de programación, comandos y laboratorios no fueron ejecutados integralmente; requieren comprobación en sus entornos correspondientes. Filosofía sigue provisional por falta del sílabo completo y confirmación como electivo. La cobertura de contenidos no garantiza una nota o dominio sin práctica.
+
+## Laboratorios y bancos de ejercicios
+
+- [Aplicaciones Web](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/tree/aplicaciones-web/practicas): Proyecto Booking Center, Vue + .NET 10; 4 pruebas JS de dominio.
+- [Estadística Aplicada I](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/tree/estadistica-aplicada/practicas): CSV, R, instrucciones Excel, 16 problemas.
+- [Complejidad Algorítmica](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/tree/complejidad-algoritmica/practicas): Python, 7 pruebas automatizadas, 20 ejercicios.
+- [Redes](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/tree/redes-y-comunicaciones/practicas): Configuraciones IOS y tabla IP; 10 retos.
+- [Arquitectura](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/tree/fundamentos-arquitectura-software/practicas): Saga en memoria, 5 pruebas, RabbitMQ Compose, 12 casos.
+- [Filosofía](https://github.com/ARivas3008/Los-cursos-de-sexto-ciclo/tree/historia-de-la-filosofia/practicas): Fichas de lectura y 20 ejercicios (provisional).
+
+Validación local: 16 pruebas pasaron (7 Python algoritmos, 5 Python Saga, 4 Node.js validación de dominio). Se compararon las huellas Git de los seis archivos de código y pruebas publicados con los ejecutados. No se compiló .NET ni el frontend completo, no se ejecutaron R, Docker o Packet Tracer. No se proporcionan archivos .pkt; las configuraciones son reproducibles manualmente. El CSV es ficticio y se puede abrir en Excel. Los simulacros y rúbricas son propios. Filosofía continúa provisional.
