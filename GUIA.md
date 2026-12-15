@@ -1,5 +1,7 @@
 # Guía provisional — Historia de la Filosofía
 
+> **Práctica:** [Laboratorios, ejercicios y soluciones](practicas/README.md).
+
 > **Continuación:** [Manual ampliado, ejercicios y laboratorios adicionales](MANUAL-AMPLIADO.md).
 
 Base parcial: [SILABO.md](SILABO.md) (2026-1, pendiente documento completo y confirmación del electivo). No se presenta como historia universal de la filosofía: los contenidos localizados se concentran en filosofía política y racionalidad. Lecturas de ampliación recomendadas, no se atribuyen al programa oficial sin verificar.
