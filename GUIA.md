@@ -1,5 +1,7 @@
 # Guía provisional — Historia de la Filosofía
 
+> **Continuación:** [Manual ampliado, ejercicios y laboratorios adicionales](MANUAL-AMPLIADO.md).
+
 Base parcial: [SILABO.md](SILABO.md) (2026-1, pendiente documento completo y confirmación del electivo). No se presenta como historia universal de la filosofía: los contenidos localizados se concentran en filosofía política y racionalidad. Lecturas de ampliación recomendadas, no se atribuyen al programa oficial sin verificar.
 
 Recursos: [Stanford Encyclopedia of Philosophy: Positive and Negative Liberty](https://plato.stanford.edu/entries/liberty-positive-negative/) (revisión de 2026); [SEP: Distributive Justice](https://plato.stanford.edu/entries/justice-distributive/); [SEP: Republicanism](https://plato.stanford.edu/entries/republicanism/); [SEP: Game Theory](https://plato.stanford.edu/entries/game-theory/); [Internet Encyclopedia of Philosophy](https://iep.utm.edu/). Prioriza textos originales y edición/páginas que indique el docente; registra fuente y página de toda cita literal.
