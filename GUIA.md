@@ -1,5 +1,7 @@
 # Guía de preparación — Redes y Comunicaciones de Datos
 
+> **Continuación:** [Manual ampliado, ejercicios y laboratorios adicionales](MANUAL-AMPLIADO.md).
+
 Base: [SILABO.md](SILABO.md), 2026-2. Guía práctica no oficial. Recursos: [Cisco Networking Academy](https://www.netacad.com/), [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer), [RFC 791 IPv4](https://www.rfc-editor.org/rfc/rfc791), [RFC 8200 IPv6](https://www.rfc-editor.org/rfc/rfc8200). Packet Tracer recomendado, no nombrado expresamente en las capturas. Practica únicamente en redes propias/simuladas. Los nombres de interfaces pueden cambiar según modelo.
 
 ## Parte 1 — Semanas 1–4: OSI, IPv4 y VLSM
