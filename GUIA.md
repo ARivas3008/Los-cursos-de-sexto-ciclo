@@ -1,5 +1,7 @@
 # Guía de preparación — Estadística Aplicada I
 
+> **Continuación:** [Manual ampliado, ejercicios y laboratorios adicionales](MANUAL-AMPLIADO.md).
+
 Base: [SILABO.md](SILABO.md), UPC 2026-2. Ejercicios propios; usa el método y convención que indique el docente. Recursos: [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/1-introduction), capítulos 1–7; [R](https://www.r-project.org/), [R Commander](https://socialsciences.mcmaster.ca/jfox/Misc/Rcmdr/), [Excel](https://support.microsoft.com/excel). Objetivo: interpretar, calcular y justificar decisiones, no solo aplicar fórmulas.
 
 ## Parte 1 — Semanas 1–5: estadística descriptiva (Control 1)
